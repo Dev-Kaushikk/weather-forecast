@@ -1,0 +1,19 @@
+.forecast-box {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.forecast-day {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    border-radius: 10px;
+    width: 100px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+.forecast-day img {
+    width: 50px;
+}
